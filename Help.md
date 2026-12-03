@@ -71,7 +71,3 @@ Route channel 10 to Axon and assign the drum sounds to its first four voices. In
 KICK+HAT/CLAP 10 · SUB 1 · METAL 2 · DRONE 3. MIDI notes 36 kick, 39 clap, 49 closed hat and 56 open hat.
 
 Set MIDI Channel to 10 in EGDR909’s settings.
-
-## Theme
-
-Open Theme in the cogwheel menu to choose Sci-fi or Warm.

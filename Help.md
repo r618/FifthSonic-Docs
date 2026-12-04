@@ -22,6 +22,8 @@ A pulse lead rests near a hollow square to the left of its puck and narrows, swa
 
 Kick and hat have no scale, so left and right is their cutoff: to the left the kick closes toward a dull thud and the hats and clap darken and soften; to the right they open fully.
 
+So the cutoff still moves at either end, it sometimes turns over against the track’s arc. Drums set dark open up on the track’s peak, eight bars closed and the next eight open. Drums set bright close through the opening and the ending of a track and over the four bars before a turning point, opening again on its downbeat. Near the middle they play as set.
+
 The faders control internal levels. The notches mark the built-in balance. The master fader sits to the right of the five lanes. Score History lists each album, track and section change with key, genre and tempo.
 
 The internal pad plays chords in its scale: an open fifth to the left of its puck, a close triad in the middle and an open triad to the right. MIDI out still sends the pad’s single note.

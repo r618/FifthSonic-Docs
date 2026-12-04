@@ -16,6 +16,8 @@ Use the dashboard keys to choose genres and scales. One genre or scale holds eve
 
 When a new track starts, its pucks glide toward their planned density and starting scale, and as the track moves from section to section each puck moves with its plan. Move a puck up for denser or down for sparser. It keeps that distance from the plan as the plan moves. From the bottom up, a lane goes from silent through each of its levels to its densest notes. Each ring follows its puck on every beat. Pull controls its speed, and zero holds it in place. The next bar uses the ring’s density to shape notes and bring lanes in or out. For sub, lead and pad, left leans toward darker scales and right toward brighter ones, among the scales you chose. Left and right also colour every lane’s sound: each eight bars it draws a new openness, mostly closed toward the left and mostly open toward the right, though either side can still draw the other. On the lead, left also lets the slides of sliding instruments run longer and reach back into the last note’s tail, while right keeps them short and only between held notes. The tonal lanes stay within one changed note of each other. Tempo is the left rail in standalone, and it stays where you set it.
 
+A pulse lead rests near a hollow square to the left of its puck and narrows, swaying faster and deeper, to the right.
+
 The faders control internal levels. The notches mark the built-in balance. The master fader sits to the right of the five lanes. Score History lists each album, track and section change with key, genre and tempo.
 
 ## MIDI and hosts

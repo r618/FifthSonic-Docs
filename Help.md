@@ -20,6 +20,8 @@ When a new track starts, its pucks glide toward their planned density and starti
 
 A pulse lead rests near a hollow square to the left of its puck and narrows, swaying faster and deeper, to the right.
 
+Kick and hat have no scale, so left and right is their cutoff: to the left the kick closes toward a dull thud and the hats and clap darken and soften; to the right they open fully.
+
 The faders control internal levels. The notches mark the built-in balance. The master fader sits to the right of the five lanes. Score History lists each album, track and section change with key, genre and tempo.
 
 The internal pad plays chords in its scale: an open fifth to the left of its puck, a close triad in the middle and an open triad to the right. MIDI out still sends the pad’s single note.

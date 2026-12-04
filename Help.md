@@ -20,6 +20,8 @@ A pulse lead rests near a hollow square to the left of its puck and narrows, swa
 
 The faders control internal levels. The notches mark the built-in balance. The master fader sits to the right of the five lanes. Score History lists each album, track and section change with key, genre and tempo.
 
+The internal pad plays chords in its scale: an open fifth to the left of its puck, a close triad in the middle and an open triad to the right. MIDI out still sends the pad’s single note.
+
 ## MIDI and hosts
 
 The standalone app exposes a CoreMIDI source named FifthSonic. Panic releases sounding notes.

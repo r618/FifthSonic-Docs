@@ -1,6 +1,6 @@
 ## Listening
 
-The living score shows the pattern playing now. Its five lanes are Kick, Hat, Sub, Metal and Drone. The playhead advances in sixteenths and the four pips above the tone pad mark the beats.
+The living score shows the pattern playing now. Its five lanes are Kick, Hat/Clap, Sub, Lead and Pad. The playhead advances in sixteenths and the four pips above the tone pad mark the beats.
 
 Play and Pause control the local transport. Jump to Beginning goes to the first downbeat. Rewind and Fast-forward move four bars at a time. Freeze holds the sounding pattern while the arrangement continues underneath. Release Freeze to join the current score.
 
@@ -14,7 +14,7 @@ The composer plays an endless run of albums. Each album has three to six tracks,
 
 Use the dashboard keys to choose genres and scales. One genre or scale holds every album to it. With several chosen, each album picks a home genre and may borrow a similar one for single tracks. A genre or scale you remove gives way within eight bars. ALL selects every choice. NONE keeps the sounding choice, or the first enabled choice. Open a key’s context menu to select only that choice.
 
-When a new track starts, its pucks glide toward their planned density and starting scale, and as the track moves from section to section each puck moves with its plan. Move a puck up for denser or down for sparser. It keeps that distance from the plan as the plan moves. From the bottom up, a lane goes from silent through each of its levels to its densest notes. Each ring follows its puck on every beat. Pull controls its speed, and zero holds it in place. The next bar uses the ring’s density to shape notes and bring lanes in or out. For sub, metal and drone, left leans toward darker scales and right toward brighter ones, among the scales you chose. The tonal lanes stay within one changed note of each other. Tempo is the left rail in standalone, and it stays where you set it.
+When a new track starts, its pucks glide toward their planned density and starting scale, and as the track moves from section to section each puck moves with its plan. Move a puck up for denser or down for sparser. It keeps that distance from the plan as the plan moves. From the bottom up, a lane goes from silent through each of its levels to its densest notes. Each ring follows its puck on every beat. Pull controls its speed, and zero holds it in place. The next bar uses the ring’s density to shape notes and bring lanes in or out. For sub, lead and pad, left leans toward darker scales and right toward brighter ones, among the scales you chose. Left and right also colour every lane’s sound: each eight bars it draws a new openness, mostly closed toward the left and mostly open toward the right, though either side can still draw the other. The tonal lanes stay within one changed note of each other. Tempo is the left rail in standalone, and it stays where you set it.
 
 The faders control internal levels. The notches mark the built-in balance. The master fader sits to the right of the five lanes. Score History lists each album, track and section change with key, genre and tempo.
 
@@ -28,46 +28,46 @@ The AUv3 instrument produces audio. The AUv3 MIDI processor sends notes to anoth
 
 ## MIDI presets
 
-Choose a MIDI preset in Music to route the generated score. The Hat lane plays closed hats, open hats and claps.
+Choose a MIDI preset in Music to route the generated score. The HAT/CLP lane plays closed hats, open hats and claps.
 
 ### By lane
 
-KICK 1 · HAT/CLAP 2 · SUB 3 · METAL 4 · DRONE 5. MIDI notes 36 kick, 39 clap, 42 closed hat and 46 open hat.
+KICK 1 · HAT/CLP 2 · SUB 3 · LEAD 4 · PAD 5. MIDI notes 36 kick, 39 clap, 42 closed hat and 46 open hat.
 
 Matches parts 1–5 in KORG iM1 Multi mode. Assign the sounds and drum notes in iM1.
 
 ### GM drums
 
-KICK+HAT/CLAP 10 · SUB 1 · METAL 2 · DRONE 3. MIDI notes 36 kick, 39 clap, 42 closed hat and 46 open hat.
+KICK+HAT/CLP 10 · SUB 1 · LEAD 2 · PAD 3. MIDI notes 36 kick, 39 clap, 42 closed hat and 46 open hat.
 
-Use a GM kit, KORG iELECTRIBE or EGDR808 on channel 10. In AUM, for example, route Sub to Model D, Metal to Synth One J6 and Drone to Animoog Z on channels 1, 2 and 3.
+Use a GM kit, KORG iELECTRIBE or EGDR808 on channel 10. In AUM, for example, route Sub to Model D, Lead to Synth One J6 and Pad to Animoog Z on channels 1, 2 and 3.
 
 ### Ruismaker
 
-KICK+HAT/CLAP 10 · SUB 1 · METAL 2 · DRONE 3. MIDI notes 49 kick, 54 clap, 63 closed hat and 66 open hat.
+KICK+HAT/CLP 10 · SUB 1 · LEAD 2 · PAD 3. MIDI notes 49 kick, 54 clap, 63 closed hat and 66 open hat.
 
 Use Ruismaker’s default keymap and kit layout. Hammerhead also accepts these notes.
 
 ### ELECTRIBE Wave
 
-KICK+HAT/CLAP 10 · SUB 1 · METAL 2 · DRONE 3. MIDI notes 36 kick, 38 clap, 40 closed hat and 41 open hat.
+KICK+HAT/CLP 10 · SUB 1 · LEAD 2 · PAD 3. MIDI notes 36 kick, 38 clap, 40 closed hat and 41 open hat.
 
 Set MIDI In Mode to Advanced. Use D1 for kick, D3 for clap, D5 for closed hat and D6 for open hat. Older versions label the hat pads D5A and D5B.
 
 ### Split clap
 
-KICK 1 · HAT 2 · SUB 3 · METAL 4 · DRONE 5 · CLAP 6. MIDI notes 36 kick, 39 clap, 42 closed hat and 46 open hat.
+KICK 1 · HAT 2 · SUB 3 · LEAD 4 · PAD 5 · CLAP 6. MIDI notes 36 kick, 39 clap, 42 closed hat and 46 open hat.
 
 Channel 6 carries the clap on its own for a separate sampler or drum voice.
 
 ### Axon 2/3
 
-KICK+HAT/CLAP 10 · SUB 1 · METAL 2 · DRONE 3. MIDI notes 60 kick, 61 clap, 62 closed hat and 63 open hat.
+KICK+HAT/CLP 10 · SUB 1 · LEAD 2 · PAD 3. MIDI notes 60 kick, 61 clap, 62 closed hat and 63 open hat.
 
 Route channel 10 to Axon and assign the drum sounds to its first four voices. In Axon 3, use MIDI Note In 60–63 for those voices and set MIDI Note To to Synth for direct hits.
 
 ### EGDR909
 
-KICK+HAT/CLAP 10 · SUB 1 · METAL 2 · DRONE 3. MIDI notes 36 kick, 39 clap, 49 closed hat and 56 open hat.
+KICK+HAT/CLP 10 · SUB 1 · LEAD 2 · PAD 3. MIDI notes 36 kick, 39 clap, 49 closed hat and 56 open hat.
 
 Set MIDI Channel to 10 in EGDR909’s settings.

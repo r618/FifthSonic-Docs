@@ -112,7 +112,7 @@ Each genre’s first instrument is its signature:
 
 The standalone app exposes a CoreMIDI source named FifthSonic. Panic releases sounding notes.
 
-Load a Standard MIDI File to loop it at the current tempo. The file keeps its channels and each port gets its own output. The instrument plays the file through GeneralUser GS. MIDI out carries the file’s notes with their pitch bend, pressure, CC 74 and RPNs, so a file recorded in MPE plays on an MPE synth. Program changes and other controllers stay with the internal synth. Use Remove to return to the generated score.
+Load a Standard MIDI File to loop it from its first beat at the current tempo. The file keeps its channels and each port gets its own output. The instrument plays the file through GeneralUser GS. MIDI out carries the file’s notes with their pitch bend, pressure, CC 74 and RPNs, so a file recorded in MPE plays on an MPE synth. Program changes and other controllers stay with the internal synth. Use Remove to return to the generated score where it left off, at its earlier tempo.
 
 The AUv3 instrument produces audio. The AUv3 MIDI processor sends notes to another instrument in the host. The host supplies tempo, position and transport.
 

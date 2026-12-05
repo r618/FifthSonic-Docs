@@ -10,6 +10,8 @@ Play and Pause control the local transport. Jump to Beginning goes to the first 
 
 Open Music to start a new composition or enter a hexadecimal seed to repeat an arrangement.
 
+A new install starts playing at once on a fresh seed, with all scales and every genre except Drone, Fracture, Dark Ambient and Downtempo. Init in the settings menu starts a fresh seed with every genre and scale.
+
 The composer plays an endless run of albums. Each album has three to six tracks, a few minutes to over a quarter of an hour long, in one home genre with a key and scale for every track. Every track has a form of its own. It gathers slowly to a late peak, breaks down and returns changed, drives from the first bar, drifts without drums, or opens a second movement halfway through. Sequences loop at their own lengths and drift against the bar. Most sections change just one thing, and some tracks run straight into the next. Each genre has two to four lead instruments and two to four pads, and every track picks one of each, so two tracks in one genre need not sound alike. A track keeps its instruments to the end. As its sections recolour them, the instruments change in character as well as brightness: a darker or brighter waveform, vowel or resonance, and a deeper colour that rings longer and moves further.
 
 Some genres have a mallet or bell lead: a marimba, a singing bowl, a celesta, a temple bell or an anvil. Toward the left of its puck the mallet is soft and the note rings longer under fewer overtones; toward the right it is hard, its overtones and a short metallic glint ring out.
@@ -29,6 +31,82 @@ So the cutoff still moves at either end, it sometimes turns over against the tra
 The faders control internal levels. The notches mark the built-in balance. The master fader sits to the right of the five lanes. Score History lists each album, track and section change with key, genre and tempo.
 
 The internal pad plays chords in its scale: an open fifth to the left of its puck, a close triad in the middle and an open triad to the right. MIDI out still sends the pad’s single note.
+
+## Voices
+
+The internal synth makes every sound itself; nothing is sampled. Each genre has its own recipe for every lane. When the music moves between genres, the recipes crossfade rather than switch. Each track also gives every lane a colour and a depth, so its sections recolour the same instrument.
+
+Each lane’s puck sets its brightness, from dark at the left to bright at the right. Every eight bars the lane draws a new openness near that side, and the sound glides to it over about a second. What brightness changes depends on the lane. On SUB, LEAD and PAD it also leans toward darker or brighter scales. With MPE out on, LEAD and PAD send it as CC 74.
+
+### Kick
+
+A sine that drops quickly in pitch at the strike, with a beater click, drive and a little room. Genres range from a long sine drop in Dub to a short, clipped kick with a hard click in Fracture.
+
+- **Dark to bright:** a low-pass from near 110 Hz, a dull thud, to fully open.
+
+### Hat/Clap
+
+The hats are metallic oscillators and filtered noise, crushed in some genres, each genre with its own closed and open lengths. The clap is bursts of noise in a band, flammed in some genres, sometimes with a short body tuned to the bass note and its fifth.
+
+- **Dark to bright:** the hats’ softening low-pass opens over four octaves and the hats come up a little. The top of the clap’s band rises three octaves, from a muffled thud to a crack.
+
+### Sub
+
+A driven sine with its second and third harmonics. In acid genres a gritty saw or pulse joins it through a resonant ladder that accents sweep open.
+
+- **Dark to bright:** the sine’s upper harmonics go from none to twice the recipe’s, and the ladder’s cutoff rises three octaves.
+
+### Lead
+
+Each lead instrument is built around its own source: a struck piano key, FM, a scanned wavetable, phase distortion, a swaying pulse, sixteen additive harmonics, a mallet on a tuned bar or bell, a windowed sync oscillator, wave terrain or a pulsar train. It often has a quiet key strike or a little of another source beneath it. After the source come a resonant filter (a low-pass of one to four poles, a band-pass, a high-pass or a notch, and a 303-style diode ladder in acid genres), sympathetic resonance, converter grain, the room and the lead’s own echo. The echo is set by genre: dotted eighths, ping-pong, worn tape, a diffused cloud or an octave shimmer, often dipping while the lead plays.
+
+- **Dark to bright, every instrument:** the filter opens by about two octaves, the key strike gets brighter and the room send grows a little.
+- **Sliding instruments:** to the left, slides are longer and reach back into the last note’s tail. To the right they are short and only between held notes.
+- **Pulse:** a hollow square to the left. To the right it narrows and sways faster and deeper.
+- **Additive:** to the left the upper harmonics are weaker and fade sooner, under a lower peak. To the right they ring on, and the peak starts higher.
+- **Mallet or bell:** to the left a soft mallet, fewer overtones and a longer ring. To the right a hard mallet with a metallic glint.
+
+Each genre’s first instrument is its signature:
+
+- **Minimal:** a phase-distortion blip through a diode ladder · Bleep, an FM sine blip · Blip, additive · Wood, a marimba
+- **Fracture:** wave terrain swelling at the strike · Glitch, hard feedback FM · Formant, a pulsar voice · Scream, a sync oscillator
+- **Drone:** a blown flute wavetable · Glass, a soft FM bell · Hum, a pulsar voice on “ah” · Bowl, a singing bowl
+- **Progressive:** additive harmonics under a falling peak · Mallet, a struck FM sine · Square, a phase-distortion pulse · Pulse, a swaying pulse
+- **Trance:** a twin saw wavetable through a ladder · Spark, an additive saw · Sync, a sync oscillator over a detuned saw · Bell, an FM bell
+- **Classic:** a 303-style saw through a diode ladder · Square acid, the 303’s pulse · Detroit, a hollow FM tone · Pulse, a house keyboard’s pulse
+- **Neo-classical:** a concert piano key · Felt, a felt-muted piano · Glass, hollow additive · Celesta, small steel bars
+- **Dub:** a pulsar voice on “o” through a phaser · Melodica, a breathy reed · Bubble, a skank organ’s bark
+- **Breakbeat:** an FM electric piano through an auto-wah · Clav, a plucky pulse · Rave, a detuned saw and sync stab
+- **Berlin School:** a wavetable sequencer pluck · Modular, a saw through a transistor ladder · Tape flute, a tape-replay flute · Pulse, an analogue pulse
+- **Dark Ambient:** a hooded sine wavetable · Chant, a pulsar voice on “oo” · Distant bell, a muffled FM bell · Temple bell, a large bell
+- **Dub Techno:** a pulse stab through a band-pass · Hollow, square-like additive · Pulse stab, a drifting pulse
+- **Industrial:** a pulsar train and feedback FM through a screaming high-pass · Clang, hard FM · Grind, saw and sync through a diode ladder · Anvil, a steel bar
+- **Downtempo:** soft, dark additive with an FM tine · Rhodes, an electric piano · Vibes, a vibraphone · Muted horn, a reed swelling through a band-pass
+- **IDM:** a sync glint over a voice-to-buzz wavetable · Blip, a pulsar train · Bloop, rubbery wave terrain · Crystal, a glassy FM tick
+
+### Pad
+
+A pad instrument blends from seven detuned saws, a pulse, sines and a sub, drawbar organ, harmonic FM, noise ringing a comb tuned to the note, a wavetable, phase distortion, clouds of grains, wave terrain, a pulsar train, Chebyshev waveshaping and a drifting additive spectrum. Some crossfade their sources on a slow orbit or step them with a sixteen-step timbre sequencer locked to the beat. A pad passes through a state-variable or ladder filter with its own sweep and envelope. Some pads also have a vowel body, chorus, tremolo or auto-pan, a pump on the beat, crush, echo or an 808 drop beneath each chord.
+
+- **Dark to bright:** the filter opens, more on some instruments than others, and the chord goes from an open fifth through a close triad to an open triad.
+
+Each genre’s first instrument is its signature:
+
+- **Minimal:** a slow orbit of a phase-distortion saw and waveshaping · Hollow, low drawbars and a sine · Wash, noise ringing a comb over a thin saw
+- **Fracture:** wave terrain jumping to a sequence · Storm, a dense cloud of short grains · Fold, folded feedback FM · Shatter, an additive spectrum that re-rolls
+- **Drone:** a drifting additive spectrum over pipes · Choir, saws through a vowel · Shimmer, long grains leaving the octave · Harmonium, reeds and drawbars
+- **Progressive:** a slow orbit of a wavetable and waveshaping · Strings, a pulse and saw ensemble · Vox, a voice wavetable through a vowel
+- **Trance:** wide supersaws and a bright octave · Ethereal, a saw ensemble on “ah” · Sweep, scanning wavetables through a ladder
+- **Classic:** a rotary chord organ with an 808 attack · Strings, a string machine · Acid, a ladder struck on random sixteenths
+- **Neo-classical:** bowed strings with a wooden body · Choir, sines and saws on “a” · Organ, a church organ
+- **Dub:** a pulsar chant over drawbars · Harmonium, reeds panning slowly · Spring, a thin chord thrown into the echo
+- **Breakbeat:** an FM electric piano with a stereo tremolo · Hoover, the rave’s chord · Soul strings, a bright saw section
+- **Berlin School:** a slow orbit with a stepping wavetable · Ensemble, a string machine with a faint choir · Tape choir, a tape-replay choir
+- **Dark Ambient:** soft grains and a dark spectrum · Catacomb, a low choir on “u” · Rumble, wave terrain over a sub · Iron, slow, deep feedback FM
+- **Dub Techno:** a gritty pulse and saw chord into a long delay · Hiss chord, drawbars and pulse with tape hiss
+- **Industrial:** a pulsar train grinding an octave below · Wall, noise and crushed saws · Sheet metal, hard FM with an 808 drop
+- **Downtempo:** warm waveshaping and a reed · Rhodes, an electric piano under tremolo · Tape strings, worn tape strings · Lounge organ, drawbars in a rotary sway
+- **IDM:** a cloud of grains jumping between frames and octaves · Prism, a scattering additive spectrum · Bend, a stepping phase-distortion pulse · Orbit, wave terrain with a wide auto-pan
 
 ## MIDI and hosts
 

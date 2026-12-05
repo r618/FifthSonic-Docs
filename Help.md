@@ -38,6 +38,10 @@ Load a Standard MIDI File to loop it at the current tempo. The file keeps its ch
 
 The AUv3 instrument produces audio. The AUv3 MIDI processor sends notes to another instrument in the host. The host supplies tempo, position and transport.
 
+## MPE out
+
+Turn on MPE out in Music to send LEA and PAD as an MPE Upper Zone: master channel 16, members 15 down to 11. Each note takes its own member channel, opens with a centred pitch bend, its lane’s brightness as CC 74 (the puck’s dark to bright, gliding with the internal sound) and its velocity as pressure. A held note’s CC 74 follows its lane while it sounds. KICK, HAT/CLP and SUB keep the preset’s channels. Point an MPE synth at channels 11–16 of the score’s output; Panic announces the zone again. While a MIDI file plays, the zone closes.
+
 ## MIDI presets
 
 Choose a MIDI preset in Music to route the generated score. The HAT/CLP lane plays closed hats, open hats and claps.

@@ -34,7 +34,7 @@ The internal pad plays chords in its scale: an open fifth to the left of its puc
 
 The standalone app exposes a CoreMIDI source named FifthSonic. Panic releases sounding notes.
 
-Load a Standard MIDI File to loop it at the current tempo. The file keeps its channels and each port gets its own output. The instrument plays the file through GeneralUser GS. Use Remove to return to the generated score.
+Load a Standard MIDI File to loop it at the current tempo. The file keeps its channels and each port gets its own output. MIDI out carries its notes with their pitch bend, pressure, CC 74 and RPNs, so a file recorded in MPE plays its zone on an MPE synth; program changes and other controllers stay with the internal synth. The instrument plays the file through GeneralUser GS. Use Remove to return to the generated score.
 
 The AUv3 instrument produces audio. The AUv3 MIDI processor sends notes to another instrument in the host. The host supplies tempo, position and transport.
 

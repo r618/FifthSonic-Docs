@@ -34,13 +34,17 @@ The internal pad plays chords in its scale: an open fifth to the left of its puc
 
 The standalone app exposes a CoreMIDI source named FifthSonic. Panic releases sounding notes.
 
-Load a Standard MIDI File to loop it at the current tempo. The file keeps its channels and each port gets its own output. MIDI out carries its notes with their pitch bend, pressure, CC 74 and RPNs, so a file recorded in MPE plays its zone on an MPE synth; program changes and other controllers stay with the internal synth. The instrument plays the file through GeneralUser GS. Use Remove to return to the generated score.
+Load a Standard MIDI File to loop it at the current tempo. The file keeps its channels and each port gets its own output. The instrument plays the file through GeneralUser GS. MIDI out carries the file’s notes with their pitch bend, pressure, CC 74 and RPNs, so a file recorded in MPE plays on an MPE synth. Program changes and other controllers stay with the internal synth. Use Remove to return to the generated score.
 
 The AUv3 instrument produces audio. The AUv3 MIDI processor sends notes to another instrument in the host. The host supplies tempo, position and transport.
 
 ## MPE out
 
-Turn on MPE out in Music to send LEA and PAD as an MPE Upper Zone: master channel 16, members 15 down to 11. Each note takes its own member channel, opens with a centred pitch bend, its lane’s brightness as CC 74 (the puck’s dark to bright, gliding with the internal sound) and its velocity as pressure. A held note’s CC 74 follows its lane while it sounds. KICK, HAT/CLP and SUB keep the preset’s channels. Point an MPE synth at channels 11–16 of the score’s output; Panic announces the zone again. While a MIDI file plays, the zone closes.
+Turn on MPE out under MIDI in Music to send LEA and PAD as an MPE Upper Zone: master channel 16, member channels 15 down to 11. In a host, the MIDI processor sends it.
+
+Each note takes the member channel released longest ago and opens with a centred pitch bend, its lane’s brightness as CC 74 and its velocity as pressure. The brightness follows the lane’s puck from dark to bright and glides as the internal sound does. While a note is held, its CC 74 and pressure follow the lane. KICK, HAT/CLP and SUB stay on the preset’s channels.
+
+Set an MPE synth to the Upper Zone, or to channels 11–16 of the score output. The zone is announced when MPE out or MIDI out turns on, and again after Panic. It closes while a MIDI file plays; the file’s own MPE goes out instead.
 
 ## MIDI presets
 

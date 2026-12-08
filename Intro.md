@@ -1,8 +1,20 @@
-# Welcome to FifthSonic
+# Welcome
 
-An instrument that composes as it plays.
+FifthSonic is semi-autonomous generative instrument for electronic music which produces rhythmical and audio content on its own while being influenced by user's live choices while it is playing.
 
-- **Listen** — the living score shows the pattern playing now.
-- **Steer** — choose genres and scales, move the tone puck, and set the lane levels with the faders.
-- **Freeze** — hold the current pattern with the key beside Play/Pause.
-- **Connect** — send MIDI to another instrument, load a MIDI file, or open FifthSonic in an AUv3 host.
+This is quick UI overview, for more in-depth and generation explanation, please see **About/Help**.
+
+This intro is shown when the app is launched for the first time and randomly selected composition should be playing.
+
+**Genres** and **Scales** restrict what genres/sounds and what scales will generator try to use when generating new bars
+
+**Tone pads** ('pucks' and their attractors) of each lane affect the density of notes via their vertical and character of the sound via their horizontal position.
+The **Pull** fader value sets how quickly current values move to new ones on each beat.
+
+The read only **Live Score** shows current beat pattern.
+
+Use **random number seed** in 'Notes' menu top right to generate new track with currently set parameters.
+
+You can use **Freeze** button next to Play/Pause to freeze currently playing pattern.
+
+The app can send MPE enabled MIDI, load a MIDI file to play instead of generating (GeneralUser GS for sound in that case) and can be used as an Audio Unit in AUv3 hosts.

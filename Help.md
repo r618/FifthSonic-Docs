@@ -10,7 +10,7 @@ See below for more about content gen.
 
 Faders for each lane at 0 dB should be tuned so they sound usable together (master volume is independent).
 
-Use **Freeze** button next to **Play/Pause** to put currently playing pattern on repeat, **Fast Forward** and **Rewind** skip 4 beats, **Jump to beginning** jumps to beat 0 of currently generated album.
+Use **Freeze** button next to **Play/Pause** to put currently playing pattern on repeat, **Loop track** right of it to play the current track again from its start instead of moving on to the next one, **Fast Forward** and **Rewind** skip 4 beats, **Jump to beginning** jumps to beat 0 of currently generated album. **Skip to start of track** and **Skip to end of track** (either side of **Rewind** / **Fast Forward**) jump to the first bar or the last four bars of the track playing, pressed again they move on to the previous or next track.
 
 
 ## Generator

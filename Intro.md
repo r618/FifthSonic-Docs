@@ -15,6 +15,6 @@ The read only **Live Score** shows current beat pattern.
 
 Use **random number seed** in 'Notes' menu top right to generate new track with currently set parameters.
 
-You can use **Freeze** button next to Play/Pause to freeze currently playing pattern.
+You can use **Freeze** and **Loop track** buttons next to Play/Pause to freeze currently playing pattern or track, skip forward/back 4 bars, one track, and jump to the beginning using buttons next to them.
 
 The app can send MPE enabled MIDI, load a MIDI file to play instead of generating (GeneralUser GS for sound in that case) and can be used as an Audio Unit in AUv3 hosts.

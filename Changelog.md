@@ -1,3 +1,5 @@
+## 1.1
+- added 'rewind to beginning' / 'fast forward to end' of a track and 'loop track' buttons to transport
 ## 1.0
 - Standalone generative audio engine with the score, tone field, fader mixer, and genre and scale keys.
 - MIDI out, MIDI file playback, AUv3 instrument and MIDI processor.

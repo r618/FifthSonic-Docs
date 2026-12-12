@@ -33,15 +33,14 @@ Each genre has some initial base combination of the above, and user can influenc
 All changes are queued up when requested, generator tries to move smoothly between them within the space of all currently active parameters values.
 
 
-## Extra score notes
-
-// TODO: FIX
+## User notes
 
 You can add your own notes to the score: tap/click a step on any lane to place a note, tap/click it again to remove it.
-A placed note shows right away as an outline; it starts playing from the next bar, where its cell fills in like the generated ones. Removing works the same way - the outline goes at once and the note stops from the next bar.
-Drag up or down from a step to place a note and change it while you drag, or to change one already there.
+Placed note shows immediately as an outline, but start playing only on next bar pass; removal works the same way.
+You can drag up and down over the placed note to change its pitch / character - see below.
+Your custom added notes stay in the pattern until you remove them, or next track is reached where they are removed automatically.
 
-The generator doesn't know about your notes - it keeps composing exactly as it would without them, your notes are just played on top. Where the generator has a note on the same step of the same lane, yours plays instead.
+The generator itself doesn't know about your notes - it keeps composing exactly as it would without them, your notes are just played on top of it. If you add a note at the same step as where the generator placed one, your plays instead.
 
 Pitch is not fixed: SUB, LEA and PAD notes are counted in steps of the lane's current scale, up from the root of the chord playing. Tap places the root, dragging up moves it to the next notes of the scale (third, fifth, ... up to two octaves), dragging down goes below the root (down to an octave). When the generator moves to another chord or scale your notes move with it, so they stay in key.
 The line inside the outline shows how high the note is.

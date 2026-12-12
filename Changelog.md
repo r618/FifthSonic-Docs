@@ -1,3 +1,6 @@
+## 1.2
+- notes can be added/removed to/from score by tapping on its cells - they follow lane's current character/synth, adjust pitch by draggin up/down; - please see **Help** for more
+
 ## 1.1
 - fixed performance (UI is less flashy, but works better)
 - added 'rewind to beginning' / 'fast forward to end' for current track and 'loop track' buttons to transport

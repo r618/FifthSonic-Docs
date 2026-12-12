@@ -26,32 +26,57 @@ Tracks are in "home" genre, with a key and scale for every track.
 Tracks can borrow their development from narrative forms and use exposition, rising action, climax, falling action, resolution etc for their notes, with exceptions like accretion, breakdown, motorik, drift, diptych and similar, and question/answer pairs - these usually follow hopefully 'correct' notes, as fourth/fifth bases for any given current scales/chords combinations.
 The narration also applies to their sound/audio and arcs can extend over the whole 'albums'.
 
-For audio the patterns receive timbre, filter, level and other values which are played by built-in synthetizers and sent out as MIDI/MPE.
+For audio the patterns receive timbre, filter, level and other values which are played by built-in synthetizers<!-- midi --> and sent out as MIDI/MPE<!-- /midi -->.
 
 Each genre has some initial base combination of the above, and user can influence the output by moving the values/circles/attractors on **Tone pads** for each lane: vertical position is intended notes density, horizontal position effect is varied per lane and current genre - for kick/hats it affects cutoff, for voices it steers them towards dark/minor or bright/major scale - based on current scales selection - and can also open/close timbre depending on what synth is currently used.
 
 All changes are queued up when requested, generator tries to move smoothly between them within the space of all currently active parameters values.
 
+
+## Extra score notes
+
+// TODO: FIX
+
+You can add your own notes to the score: tap/click a step on any lane to place a note, tap/click it again to remove it.
+A placed note shows right away as an outline; it starts playing from the next bar, where its cell fills in like the generated ones. Removing works the same way - the outline goes at once and the note stops from the next bar.
+Drag up or down from a step to place a note and change it while you drag, or to change one already there.
+
+The generator doesn't know about your notes - it keeps composing exactly as it would without them, your notes are just played on top. Where the generator has a note on the same step of the same lane, yours plays instead.
+
+Pitch is not fixed: SUB, LEA and PAD notes are counted in steps of the lane's current scale, up from the root of the chord playing. Tap places the root, dragging up moves it to the next notes of the scale (third, fifth, ... up to two octaves), dragging down goes below the root (down to an octave). When the generator moves to another chord or scale your notes move with it, so they stay in key.
+The line inside the outline shows how high the note is.
+
+KICK has one sound, dragging does nothing.
+HAT/CLP has three sounds on one line: tap places a closed hat, drag up one step for a clap, two steps for an open hat; drag back down to return. Only one of them can sound on a step.
+
+Your notes take the lane's level, timbre and filter of the bar they play in, including the tone pads and faders, and still play (a bit quieter) when the lane itself is silent.
+
+Notes stay for the current track: they keep playing through **Loop track** and while **Freeze** is on, and are removed when the next track starts (also by skipping to another track or changing the **random number seed**). They are saved with the session.
+<!-- midi -->Your notes are part of the score, so MIDI out sends them too, on the lane's channel and notes of the MIDI preset.
+<!-- /midi -->Right click (or long press) a lane's name to clear that lane's notes or all of them.
+
+
 ## Synths
 
 Vary per genre, track and lane, most 'drum' lanes (Kick/Hats/Claps) use 808 and 909 derived sounds, Sub is 303, and Lead and Pad use combinations of FM, wavetable, granular and strings synthesis.
 
-Each lane’s puck/circle sets 'brightness' for SUB, LEAD and PAD lanes and with MPE out on, LEAD and PAD send it as CC 74.
+Each lane’s puck/circle sets 'brightness' for SUB, LEAD and PAD lanes<!-- midi --> and with MPE out on, LEAD and PAD send it as CC 74<!-- /midi -->.
 
 SUB, LEA and PAD are genre specific and use different synthesis methods for each.
 
-## MIDI and hosts
+## MIDI<!-- midi --> and hosts<!-- /midi -->
 
-The standalone app exposes a CoreMIDI source named FifthSonic. Panic releases all sounding notes.
+<!-- midi --><!-- apple -->The standalone app exposes a CoreMIDI source named FifthSonic. <!-- /apple --><!-- windows -->The VST3 and CLAP plug-ins send MIDI to the DAW, the standalone player doesn't send MIDI. <!-- /windows --><!-- /midi -->Panic releases all sounding notes.
 
 **MIDI file**: it's possible to load a MIDI file instead of generating the content - the file loops from its first beat at the current tempo. 
-The file keeps its channels and each port gets its own output, instrument plays the file through GeneralUser GS.
-MIDI out carries the file’s notes with their pitch bend, pressure, CC 74 and RPNs, so a file recorded in MPE plays on an MPE synth.
-Program changes and other controllers stay with the internal synth. Use Remove to return to the generated score where it left off, at its earlier tempo.
+The file keeps its channels<!-- midi --> and each port gets its own output<!-- /midi -->, instrument plays the file through GeneralUser GS.
+<!-- midi -->MIDI out carries the file’s notes with their pitch bend, pressure, CC 74 and RPNs, so a file recorded in MPE plays on an MPE synth.
+<!-- /midi -->Program changes and <!-- midi -->other <!-- /midi -->controllers stay with the internal synth. Use Remove to return to the generated score where it left off, at its earlier tempo.
 
+<!-- midi -->
 ## MIDI MPE out
 
-Turn on MPE out under MIDI in Music to send LEA and PAD as an MPE Upper Zone: master channel 16, member channels 15 down to 11. In a host, the MIDI processor sends it.
+Turn on <!-- apple -->MPE out<!-- /apple --><!-- windows -->MIDI output and MPE<!-- /windows --> under MIDI in Music to send LEA and PAD as an MPE Upper Zone: master channel 16, member channels 15 down to 11.<!-- apple --> In a host, the MIDI processor sends it.<!-- /apple -->
 
 Each note takes the member channel released longest ago and opens with a centered pitch bend, its lane’s brightness as CC 74 and its velocity as pressure. While a note is held, its CC 74 and pressure follow the lane. KICK, HAT/CLP and SUB stay on the preset’s channels.
 
@@ -60,13 +85,13 @@ Set an MPE synth to the Upper Zone, or to channels 11–16 of the score output. 
 ## MIDI presets
 
 // HAT/CLP lane plays closed hats, open hats and claps
-Several MIDI channels mappings presets:
+<!-- apple -->Several MIDI channels mappings presets:<!-- /apple --><!-- windows -->The plug-ins send the By lane mapping:<!-- /windows -->
 
 ### By lane
 
 KICK 1 - HAT/CLP 2 - SUB 3 - LEAD 4 - PAD 5
 MIDI notes 36 kick, 39 clap, 42 closed hat and 46 open hat.
-
+<!-- apple -->
 ### GM drums
 
 KICK+HAT/CLP 10 - SUB 1 - LEAD 2 - PAD 3
@@ -102,3 +127,4 @@ MIDI notes 60 kick, 61 clap, 62 closed hat and 63 open hat.
 
 KICK+HAT/CLP 10 - SUB 1 - LEAD 2 - PAD 3
 MIDI notes 36 kick, 39 clap, 49 closed hat and 56 open hat.
+<!-- /apple --><!-- /midi -->

@@ -65,7 +65,7 @@ SUB, LEA and PAD are genre specific and use different synthesis methods for each
 
 ## MIDI<!-- midi --> and hosts<!-- /midi -->
 
-<!-- midi --><!-- apple -->The standalone app exposes a CoreMIDI source named FifthSonic. <!-- /apple --><!-- windows -->The VST3 and CLAP plug-ins send MIDI to the DAW, the standalone player doesn't send MIDI. <!-- /windows --><!-- /midi -->Panic releases all sounding notes.
+<!-- midi --><!-- apple -->The standalone app exposes a CoreMIDI source named FifthSonic. <!-- /apple --><!-- windows -->The VST3 and CLAP plug-ins send MIDI to the DAW. The standalone player sends it to the output device chosen under MIDI in Music, with a device for each port of a MIDI file that has several; to reach another app, choose a virtual MIDI port. <!-- /windows --><!-- /midi -->Panic releases all sounding notes.
 
 **MIDI file**: it's possible to load a MIDI file instead of generating the content - the file loops from its first beat at the current tempo. 
 The file keeps its channels<!-- midi --> and each port gets its own output<!-- /midi -->, instrument plays the file through GeneralUser GS.

@@ -15,6 +15,6 @@ The **Live Score** shows current beat pattern; tap a step to add your own note t
 
 Use **random number seed** in 'Notes' menu top right to generate new track with currently set parameters.
 
-You can use **Freeze** and **Loop track** buttons next to Play/Pause to freeze currently playing pattern or track, skip forward/back 4 bars, one track, and jump to the beginning using buttons next to them.
+You can use **Freeze** and **Loop track** buttons next to Play/Pause to freeze currently playing pattern or track, skip forward/back 4 bars, one track, and jump to the beginning using buttons next to them. **Loop album** repeats the current album from its first track. Press the active button again to turn looping off.
 
 The app can <!-- midi -->send MPE enabled MIDI, <!-- /midi -->load a MIDI file to play instead of generating (GeneralUser GS for sound in that case)<!-- apple --><!-- midi --> and can be used as an Audio Unit in AUv3 hosts<!-- /midi --><!-- /apple --><!-- windows --> and can be used as a VST3 or CLAP plug-in<!-- /windows -->.

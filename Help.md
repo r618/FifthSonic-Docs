@@ -72,6 +72,41 @@ The file keeps its channels<!-- midi --> and each port gets its own output<!-- /
 <!-- midi -->MIDI out carries the file’s notes with their pitch bend, pressure, CC 74 and RPNs, so a file recorded in MPE plays on an MPE synth.
 <!-- /midi -->Program changes and <!-- midi -->other <!-- /midi -->controllers stay with the internal synth. Use Remove to return to the generated score where it left off, at its earlier tempo.
 
+<!-- midi --><!-- apple -->
+## Host parameters
+
+The Audio Units (instrument and MIDI processor) expose these parameters to the host, for automation, host LFOs and modulators, and MIDI CC through the host's own MIDI mapping. FifthSonic itself reads no CCs other than All Sound Off (120) and All Notes Off (123).
+
+### Continuous - good for LFOs and CC
+
+| # | Name | Range | Default |
+|---|---|---|---|
+| 0 | Output Gain | 0–1 | 1 |
+| 1 | Local Tempo | 40–220 BPM | 120 |
+| 7 | Influence | 0–1 | 0.65 |
+| 9–13 | Kick, Hat/Clap, Sub, Lead, Pad Level | 0–2 (off to +6 dB) | 1 |
+| 19–23 | Kick … Pad Darkness | 0–1 (1 is left, dark) | 0.75 |
+| 24–28 | Kick … Pad Density | 0–1 (1 is top, densest) | 0.3 |
+
+### Switches
+
+| # | Name | Default |
+|---|---|---|
+| 2 | Run | on |
+| 3 | Internal Sound | on |
+| 5 | Follow Host | on |
+| 15 | MIDI Out | on |
+| 29 | MPE Out | off |
+
+### Selectors
+
+| # | Name | Values |
+|---|---|---|
+| 4 | Genres | bitmask of the selected genres, 0–65534 |
+| 6 | Scales | bitmask of the selected scales, 0–2046 |
+| 14 | MIDI Channels | the MIDI presets below, 0–6 |
+<!-- /apple --><!-- /midi -->
+
 <!-- midi -->
 ## MIDI MPE out
 

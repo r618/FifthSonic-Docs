@@ -1,3 +1,7 @@
+## 1.3
+- slightly rebalanced/+normalized lanes' levels across genres
+
+
 ## 1.2
 - **User notes**: notes can be added/removed to/from score by tapping on its cells - they follow lane's current character/synth, adjust pitch/character by draggin up/down - please see **Help** for more
 - added **Loop album** button to transport

@@ -6,7 +6,7 @@ This is quick UI overview, for more in-depth and generation explanation, please 
 
 This intro is shown when the app is launched for the first time and randomly selected composition should be playing.
 
-**Genres** and **Scales** restrict what genres/sounds and what scales will generator try to use when generating new bars
+**Genres** and **Scales** restrict what genres/sounds and what scales will generator try to use when generating new bars, **Keys** the keys of its tracks
 
 **Tone pads** ('pucks' and their attractors) of each lane affect the density of notes via their vertical and character of the sound via their horizontal position.
 The **Pull** fader value sets how quickly current values move to new ones on each beat.

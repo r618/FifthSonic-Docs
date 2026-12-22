@@ -1,4 +1,8 @@
 ## 1.3
+- **Keys**: select which keys the tracks are generated in, or just one to stay in it; the key playing now is lit
+- sessions saved in earlier versions have no key selection and are loaded in **C** - select other keys and save the session again to change it
+- factory sessions have their own keys
+- fixed parameter numbers in Help
 - slightly rebalanced/+normalized lanes' levels across genres
 - **Loop track** and **Loop album** in hosts: the loop follows the host's bars, starting at its first one (modulo loop length)
 - fixed UI in desktop hosts

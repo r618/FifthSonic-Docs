@@ -4,6 +4,9 @@ The app generates beats and tracks resembling several electronic genres using th
 
 **Genres** and **Scales** restrict new content to be generated to follow only selected sub/sets of specified rhytmic/synths/scales options.
 
+**Keys** does the same for the key (tonic) of the tracks: each track takes one of the selected keys and all lanes share it, while major or minor comes from **Scales** - C minor is C in Keys and Natural minor in Scales. Select only one key to stay in it, e.g. to play along; the key playing now is lit. If you deselect the key playing now, the music moves to the nearest selected one within eight bars.
+Sessions saved before Keys was added are loaded in C.
+
 **Tone pads** (circles/'pucks' and their attractors) of each lane affect the density of notes via their vertical and character of the sound via their horizontal position.
 Top is max. density /per genre, bottom should generate no notes; left/right affect minor/major scales transitions, cutoff for kick/hats, and other synths' parameters of given genre.
 See below for more about content gen.
@@ -17,7 +20,7 @@ In a host, **Freeze**, **Loop track** and **Loop album** are available and the h
 
 ## Generator
 
-All tracks belonging to an 'album' - current track set being played -, their content, (optional) segueing between them, sounds and movements,... are generated beforehand based on **random number seed**, selection of **Genres** and **Scales** and internal rules for genres audio and rhythmic patterns.
+All tracks belonging to an 'album' - current track set being played -, their content, (optional) segueing between them, sounds and movements,... are generated beforehand based on **random number seed**, selection of **Genres**, **Scales** and **Keys** and internal rules for genres audio and rhythmic patterns.
 
 This happens when the app is launched for the first time, when the **random number seed** is changed, or user selects **Init** from **Settings** menu.
 User can leave generation running, once it runs its course new track set /'album' is generated, too.
@@ -87,8 +90,8 @@ The Audio Units (instrument and MIDI processor) expose these parameters to the h
 | 1 | Local Tempo | 40–220 BPM | 120 |
 | 7 | Influence | 0–1 | 0.65 |
 | 9–13 | Kick, Hat/Clap, Sub, Lead, Pad Level | 0–2 (off to +6 dB) | 1 |
-| 19–23 | Kick … Pad Darkness | 0–1 (1 is left, dark) | 0.75 |
-| 24–28 | Kick … Pad Density | 0–1 (1 is top, densest) | 0.3 |
+| 16–20 | Kick … Pad Darkness | 0–1 (1 is left, dark) | 0.75 |
+| 21–25 | Kick … Pad Density | 0–1 (1 is top, densest) | 0.3 |
 
 ### Switches
 
@@ -98,15 +101,16 @@ The Audio Units (instrument and MIDI processor) expose these parameters to the h
 | 3 | Internal Sound | on |
 | 5 | Follow Host | on |
 | 15 | MIDI Out | on |
-| 29 | MPE Out | off |
+| 26 | MPE Out | off |
 
 ### Selectors
 
 | # | Name | Values |
 |---|---|---|
-| 4 | Genres | bitmask of the selected genres, 0–65534 |
-| 6 | Scales | bitmask of the selected scales, 0–2046 |
+| 4 | Genres | bitmask of the selected genres, 0–32767 |
+| 6 | Scales | bitmask of the selected scales, 0–1023 |
 | 14 | MIDI Channels | the MIDI presets below, 0–6 |
+| 27 | Keys | bitmask of the selected keys, 0–4095: C is 1, C♯ 2, D 4 … B 2048 |
 <!-- /apple --><!-- /midi -->
 
 <!-- midi -->

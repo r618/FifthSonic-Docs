@@ -9,6 +9,7 @@ The app generates beats and tracks resembling several electronic genres using th
 - The key changes between tracks, mostly by a fourth or a fifth, or stays the same.
 - A newly selected key can come in from the next track.
 - If you deselect the key playing now, the music moves to the nearest selected one within eight bars.
+- **Loop track** stays in its key, **Loop album** starts again with the keys selected now - the same in the app and in hosts.
 - Sessions saved before Keys was added are loaded in C.
 
 **Tone pads** (circles/'pucks' and their attractors) of each lane affect the density of notes via their vertical and character of the sound via their horizontal position.

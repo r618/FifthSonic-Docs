@@ -11,7 +11,9 @@ See below for more about content gen.
 Faders for each lane at 0 dB should be tuned so they sound usable together (master volume is independent).
 
 Use **Freeze** button next to **Play/Pause** to put currently playing pattern on repeat, **Loop track** right of it to play the current track again from its start instead of moving on to the next one, **Fast Forward** and **Rewind** skip 4 bars, **Jump to beginning** jumps to beat 0 of currently generated album. **Skip to start of track** and **Skip to end of track** (either side of **Rewind** / **Fast Forward**) jump to the first bar or the last four bars of the track playing, pressed again they move on to the previous or next track. **Loop album** repeats the current album from its first track. Press the active button again to turn looping off.
-
+<!-- midi -->
+In a host, **Freeze**, **Loop track** and **Loop album** are available and the host's transport does the rest. The loop starts at the host's first bar and repeats from there, so rewinding the host to its beginning always plays the looped track or album from its start. Turning a loop on or off can therefore move the music to another bar at the next downbeat. Host automation stays on the host's timeline and does not repeat with the loop.
+<!-- /midi -->
 
 ## Generator
 

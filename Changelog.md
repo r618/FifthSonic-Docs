@@ -1,6 +1,7 @@
 ## 1.3
 - slightly rebalanced/+normalized lanes' levels across genres
-
+- **Loop track** and **Loop album** in hosts: the loop follows the host's bars, starting at its first one (modulo loop length)
+- fixed UI in desktop hosts
 
 ## 1.2
 - **User notes**: notes can be added/removed to/from score by tapping on its cells - they follow lane's current character/synth, adjust pitch/character by draggin up/down - please see **Help** for more

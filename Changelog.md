@@ -6,6 +6,7 @@
 	- sessions saved in earlier versions have no key selection and are loaded in **C** as default
 	- factory sessions have their own initial keys
 - fixed UI in desktop hosts
+- added line strip above beat bar to indicate current track/song position within current 'album'
 - corrected parameter numbers in Help
 
 ## 1.2

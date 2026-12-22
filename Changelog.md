@@ -1,12 +1,12 @@
 ## 1.3
-- **Keys**: select which keys the tracks are generated in, or just one to stay in it; the key playing now is lit
-- the key changes between tracks, and within eight bars when you change the selection: after adding a key the seed picks again, after deselecting the one playing the nearest is used - also in loops, in the app and in hosts
-- sessions saved in earlier versions have no key selection and are loaded in **C** - select other keys and save the session again to change it
-- factory sessions have their own keys
-- fixed parameter numbers in Help
 - slightly rebalanced/+normalized lanes' levels across genres
-- **Loop track** and **Loop album** in hosts: the loop follows the host's bars, starting at its first one (modulo loop length)
+- **Loop track** and **Loop album** are also available in hosts: the loop follows the host's bars, starting at its first one (modulo loop length)
+- added **Keys**: select which keys the tracks are generated in, or just one to stay in it; the key playing now is lit
+	- the key changes between tracks, and within eight bars when you change the selection: after adding a key the seed picks again, after deselecting the one playing the nearest is used - also in loops, in the app and in hosts
+	- sessions saved in earlier versions have no key selection and are loaded in **C** as default
+	- factory sessions have their own initial keys
 - fixed UI in desktop hosts
+- corrected parameter numbers in Help
 
 ## 1.2
 - **User notes**: notes can be added/removed to/from score by tapping on its cells - they follow lane's current character/synth, adjust pitch/character by draggin up/down - please see **Help** for more

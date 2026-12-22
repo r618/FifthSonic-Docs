@@ -7,9 +7,9 @@ The app generates beats and tracks resembling several electronic genres using th
 **Keys** does the same for the key (tonic) of the tracks: each track takes one of the selected keys and all lanes share it, while major or minor comes from **Scales** - C minor is C in Keys and Natural minor in Scales. Select only one key to stay in it, e.g. to play along; the key playing now is lit.
 
 - The key changes between tracks, mostly by a fourth or a fifth, or stays the same.
-- A newly selected key can come in from the next track.
-- If you deselect the key playing now, the music moves to the nearest selected one within eight bars.
-- **Loop track** stays in its key, **Loop album** starts again with the keys selected now - the same in the app and in hosts.
+- When you select another key, the random number seed picks the track's key again from the selected ones within eight bars - it can be the same one.
+- When you deselect the key playing now, the music moves to the nearest selected one within eight bars.
+- It works the same with **Loop track** and **Loop album**, in the app and in hosts.
 - Sessions saved before Keys was added are loaded in C.
 
 **Tone pads** (circles/'pucks' and their attractors) of each lane affect the density of notes via their vertical and character of the sound via their horizontal position.

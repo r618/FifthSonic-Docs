@@ -4,8 +4,12 @@ The app generates beats and tracks resembling several electronic genres using th
 
 **Genres** and **Scales** restrict new content to be generated to follow only selected sub/sets of specified rhytmic/synths/scales options.
 
-**Keys** does the same for the key (tonic) of the tracks: each track takes one of the selected keys and all lanes share it, while major or minor comes from **Scales** - C minor is C in Keys and Natural minor in Scales. Select only one key to stay in it, e.g. to play along; the key playing now is lit. If you deselect the key playing now, the music moves to the nearest selected one within eight bars.
-Sessions saved before Keys was added are loaded in C.
+**Keys** does the same for the key (tonic) of the tracks: each track takes one of the selected keys and all lanes share it, while major or minor comes from **Scales** - C minor is C in Keys and Natural minor in Scales. Select only one key to stay in it, e.g. to play along; the key playing now is lit.
+
+- The key changes between tracks, mostly by a fourth or a fifth, or stays the same.
+- A newly selected key can come in from the next track.
+- If you deselect the key playing now, the music moves to the nearest selected one within eight bars.
+- Sessions saved before Keys was added are loaded in C.
 
 **Tone pads** (circles/'pucks' and their attractors) of each lane affect the density of notes via their vertical and character of the sound via their horizontal position.
 Top is max. density /per genre, bottom should generate no notes; left/right affect minor/major scales transitions, cutoff for kick/hats, and other synths' parameters of given genre.

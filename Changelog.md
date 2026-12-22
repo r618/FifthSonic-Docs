@@ -1,6 +1,7 @@
 ## 1.3
 - slightly rebalanced/+normalized lanes' levels across genres
 - **Loop track** and **Loop album** are also available in hosts: the loop follows the host's bars, starting at its first one (modulo loop length)
+- updated behavior for freezes and loops and saving/restoring with user notes/content
 - added **Keys**: select which keys the tracks are generated in, or just one to stay in it
 	- the key - if more than one active - changes between tracks, and within eight bars when you change the selection: after adding a key the seed picks again, after deselecting the one playing the nearest is used - also in loops
 	- sessions saved in earlier versions have no key selection and are loaded in **C** as default

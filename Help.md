@@ -123,7 +123,7 @@ The Audio Units (instrument and MIDI processor) expose these parameters to the h
 |---|---|---|
 | 4 | Genres | bitmask of the selected genres, 0–32767 |
 | 6 | Scales | bitmask of the selected scales, 0–1023 |
-| 14 | MIDI Channels | the MIDI presets below, 0–6 |
+| 14 | MIDI Channels | the MIDI presets below, 0–7 |
 | 27 | Keys | bitmask of the selected keys, 0–4095: C is 1, C♯ 2, D 4 … B 2048 |
 <!-- /apple --><!-- /midi -->
 
@@ -138,47 +138,43 @@ Set an MPE synth to the Upper Zone, or to channels 11–16 of the score output. 
 
 ## MIDI presets
 
-// HAT/CLP lane plays closed hats, open hats and claps
-<!-- apple -->Several MIDI channels mappings presets:<!-- /apple --><!-- windows -->The plug-ins send the By lane mapping:<!-- /windows -->
+FifthSonic sends the notes you see on the score, nothing more: one MIDI note for each.<!-- apple --> The preset decides which channel and note number they use, so pick the one that matches the app or synth you want to play.<!-- /apple --><!-- windows --> Each lane has its own channel:<!-- /windows -->
 
 ### By lane
 
-KICK 1 - HAT/CLP 2 - SUB 3 - LEAD 4 - PAD 5
-MIDI notes 36 kick, 39 clap, 42 closed hat and 46 open hat.
+<!-- apple -->For synths. Each lane has its own channel:
+
+<!-- /apple -->KICK 1 - HAT/CLP 2 - SUB 3 - LEAD 4 - PAD 5
+Kick is note 36, clap 39, closed hat 42 and open hat 46. SUB, LEAD and PAD play their own pitches.
 <!-- apple -->
-### GM drums
-
-KICK+HAT/CLP 10 - SUB 1 - LEAD 2 - PAD 3
-MIDI notes 36 kick, 39 clap, 42 closed hat and 46 open hat.
-
-### Ruismaker
-
-KICK+HAT/CLP 10 - SUB 1 - LEAD 2 - PAD 3
-MIDI notes 49 kick, 54 clap, 63 closed hat and 66 open hat.
-
-Should work also for e.g. Hammerhead.
-
-### ELECTRIBE Wave
-
-KICK+HAT/CLP 10 - SUB 1 - LEAD 2 - PAD 3
-MIDI notes 36 kick, 38 clap, 40 closed hat and 41 open hat.
-
-// should work with MIDI In Mode Advanced and D1 for kick, D3 for clap, D5 for closed hat and D6 for open hat
-
 ### Split clap
 
-KICK 1 - HAT 2 - SUB 3 - LEAD 4 - PAD 5 - CLAP 6
-MIDI notes 36 kick, 39 clap, 42 closed hat and 46 open hat.
+Same as By lane, but the clap gets channel 6 for itself.
 
-Channel 6 carries the clap on its own.
+### Drum kits
 
-### Axon 2/3
+For drum machines. All drums go to channel 10, PAD goes to channel 3.
 
-KICK+HAT/CLP 10 - SUB 1 - LEAD 2 - PAD 3
-MIDI notes 60 kick, 61 clap, 62 closed hat and 63 open hat.
+The score has no snare or toms, so SUB plays the snare and LEAD plays the toms. LEAD’s note picks the tom: C to D♯ is low, E to G is mid, G♯ to B is high.
 
-### EGDR909
+These are the notes each preset sends:
 
-KICK+HAT/CLP 10 - SUB 1 - LEAD 2 - PAD 3
-MIDI notes 36 kick, 39 clap, 49 closed hat and 56 open hat.
+| Preset | Kick / snare / clap | Hat closed / open | Tom low / mid / high |
+|---|---|---|---|
+| GM drums | 36 / 38 / 39 | 42 / 46 | 45 / 48 / 50 |
+| Ruismaker | 49 / 51 / 54 | 63 / 66 | 56 / 58 / 61 |
+| Ruismaker FM | 49 / 51 / 54 | 61 / 61 | 56 / 58 / 58 |
+| ELECTRIBE Wave | 36 / 37 / 38 | 40 / 41 | 39 / 42 / 43 |
+| Axon 2/3 | 60 / 64 / 61 | 62 / 63 | 65 / 66 / 66 |
+| EGDR909 | 36 / 38 / 39 | 49 / 56 | 43 / 47 / 50 |
+
+Good to know:
+
+- **Ruismaker** and **Ruismaker FM**: turn GM Keymap off. FM has only six drums, so both hats play its one hi-hat.
+- **Multiout** versions: every drum has its own audio output. If you hear only the kick, connect the other outputs in your host, or use the version without Multiout.
+- **Hammerhead**: use the Ruismaker preset.
+- **ELECTRIBE Wave**: set MIDI In Mode to Advanced.
+- **EGDR909**: set its MIDI channel to 10.
+- No toms? Turn MPE out off, it sends LEAD to other channels.
+- Drone has no kick, all other genres can play every drum.
 <!-- /apple --><!-- /midi -->

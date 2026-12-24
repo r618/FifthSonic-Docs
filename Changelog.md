@@ -1,3 +1,5 @@
+- UI made more reponsive
+
 ## 1.3
 - slightly rebalanced lanes' levels across genres
 - **Loop track** and **Loop album** are also available in hosts: the loop follows the host's bars, starting at its first one (modulo loop length)
@@ -11,7 +13,7 @@
 - added line strip above beat bar to indicate current track/song position within current 'album'
 - corrected parameter numbers in Help
 
-## 1.2
+## 1.2.0/.1
 - **User notes**: notes can be added/removed to/from score by tapping on its cells - they follow lane's current character/synth, adjust pitch/character by draggin up/down - please see **Help** for more
 - added **Loop album** button to transport
 - added AU parameters section to Help

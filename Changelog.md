@@ -1,6 +1,7 @@
 ## 1.3.1
 - claps and open hats in all genres - they were used previously only in some - like Classic, and IDM genres.. -
 - drum kit MIDI presets (GM drums, Ruismaker, Ruismaker FM, ELECTRIBE Wave, Axon 2/3, EGDR909) play the whole kit on channel 10: SUB is on snare, and LEAD on the low, mid and high toms - **Help** for MIDI presets was updated, please check it out for details
+- GM drums toms updated to 43/47/50
 - UI made more reponsive
 
 ## 1.3

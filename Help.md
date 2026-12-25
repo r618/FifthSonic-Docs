@@ -161,7 +161,7 @@ These are the notes each preset sends:
 
 | Preset | Kick / snare / clap | Hat closed / open | Tom low / mid / high |
 |---|---|---|---|
-| GM drums | 36 / 38 / 39 | 42 / 46 | 45 / 48 / 50 |
+| GM drums | 36 / 38 / 39 | 42 / 46 | 43 / 47 / 50 |
 | Ruismaker | 49 / 51 / 54 | 63 / 66 | 56 / 58 / 61 |
 | Ruismaker FM | 49 / 51 / 54 | 61 / 61 | 56 / 58 / 58 |
 | ELECTRIBE Wave | 36 / 37 / 38 | 40 / 41 | 39 / 42 / 43 |
@@ -170,11 +170,10 @@ These are the notes each preset sends:
 
 Good to know:
 
-- **Ruismaker** and **Ruismaker FM**: turn GM Keymap off. FM has only six drums, so both hats play its one hi-hat.
-- **Multiout** versions: every drum has its own audio output. If you hear only the kick, connect the other outputs in your host, or use the version without Multiout.
-- **Hammerhead**: use the Ruismaker preset.
-- **ELECTRIBE Wave**: set MIDI In Mode to Advanced.
-- **EGDR909**: set its MIDI channel to 10.
-- No toms? Turn MPE out off, it sends LEAD to other channels.
-- Drone has no kick, all other genres can play every drum.
+- **Ruismaker** and **Ruismaker FM**: turn GM Keymap off. FM has only six drums, so both hats play its one hi-hat
+- **Hammerhead**: use the Ruismaker preset
+- **ELECTRIBE Wave**: set MIDI In Mode to Advanced
+- **EGDR909**: set its MIDI channel to 10
+- MPE sends LEAD to other channels - turn it off if some toms are missing
+- Drone has no kick, all other genres can play every drum
 <!-- /apple --><!-- /midi -->
